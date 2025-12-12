@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="catering.businesslogic.kitchen.SummarySheetTest" time="2.532" tests="3" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\giorg\OneDrive\Desktop\ProgettoSAS\Codice\catering\target\test-classes;C:\Users\giorg\OneDrive\Desktop\ProgettoSAS\Codice\catering\target\classes;C:\Users\giorg\.m2\repository\org\xerial\sqlite-jdbc\3.49.1.0\sqlite-jdbc-3.49.1.0.jar;C:\Users\giorg\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.12.2\junit-jupiter-api-5.12.2.jar;C:\Users\giorg\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\giorg\.m2\repository\org\junit\platform\junit-platform-commons\1.12.2\junit-platform-commons-1.12.2.jar;C:\Users\giorg\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\giorg\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.12.2\junit-jupiter-engine-5.12.2.jar;C:\Users\giorg\.m2\repository\org\junit\platform\junit-platform-engine\1.12.2\junit-platform-engine-1.12.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Europe/Rome"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IT"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\giorg\AppData\Local\Temp\surefire16346258528521155738\surefirebooter-20250917151217587_3.jar C:\Users\giorg\AppData\Local\Temp\surefire16346258528521155738 2025-09-17T15-12-17_442-jvmRun1 surefire-20250917151217587_1tmp surefire_0-20250917151217587_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\giorg\OneDrive\Desktop\ProgettoSAS\Codice\catering\target\test-classes;C:\Users\giorg\OneDrive\Desktop\ProgettoSAS\Codice\catering\target\classes;C:\Users\giorg\.m2\repository\org\xerial\sqlite-jdbc\3.49.1.0\sqlite-jdbc-3.49.1.0.jar;C:\Users\giorg\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.12.2\junit-jupiter-api-5.12.2.jar;C:\Users\giorg\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\giorg\.m2\repository\org\junit\platform\junit-platform-commons\1.12.2\junit-platform-commons-1.12.2.jar;C:\Users\giorg\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\giorg\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.12.2\junit-jupiter-engine-5.12.2.jar;C:\Users\giorg\.m2\repository\org\junit\platform\junit-platform-engine\1.12.2\junit-platform-engine-1.12.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\giorg"/>
+    <property name="user.language" value="it"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-01-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\giorg\OneDrive\Desktop\ProgettoSAS\Codice\catering"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\giorg\AppData\Local\Temp\surefire16346258528521155738\surefirebooter-20250917151217587_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.2+13-LTS-58"/>
+    <property name="user.name" value="giorg"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\giorg\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\giorg\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.2"/>
+    <property name="user.dir" value="C:\Users\giorg\OneDrive\Desktop\ProgettoSAS\Codice\catering"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\System32\HWAudioDriver;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps;C:\ProgramData\chocolatey\bin;C:\MinGW\bin;C:\Program Files\Git\cmd;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\giorg\AppData\Local\Microsoft\WindowsApps\python.exe;C:\Users\giorg\AppData\Roaming\Python\Python313\Scripts;C:\Program Files\MongoDB\Tools\100\bin;C:\Program Files\PostgreSQL\17\bin;C:\Program Files\nodejs\;C:\Program Files\apache-maven-3.9.11\bin;C:\Program Files\sqlite3;C:\Users\giorg\AppData\Local\Programs\Python\Launcher\;C:\Users\giorg\AppData\Local\Microsoft\WindowsApps;;C:\Users\giorg\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\giorg\AppData\Roaming\npm;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.2+13-LTS-58"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testGetInfoDipendente" classname="catering.businesslogic.kitchen.SummarySheetTest" time="0.047">
+    <system-out><![CDATA[
+
+=== TEST 1: Informazioni Richieste Ferie ===
+
+Descrizione: Selezionando una richiesta ferie (HolidayRequest) ottengo:
+  - Nome del dipendente richiedente
+  - Giorni ferie ancora disponibili
+  - Date di disponibilità già comunicate
+
+Elenco richieste ferie ricevute:
+  1. From: 2026-01-18 -> To: 2026-01-26 ID Dipendente: 9
+  2. From: 2026-01-20 -> To: 2026-01-24 ID Dipendente: 5
+  3. From: 2026-01-22 -> To: 2026-02-01 ID Dipendente: 7
+
+Analisi richieste 1 e 2:
+
+Richiesta ferie selezionata:
+  From: 2026-01-18 -> To: 2026-01-26
+Dipendente:
+  contactId: 9 | name: Anna | surname: Ferretti | email:anna.ferretti@email.it | whatsapp: 3463217782 | address: Via Mazzini 24, Torino | fiscalCode: FRRANA92I14E512A
+Giorni di ferie rimasti: 12
+Date disponibili comunicate:
+  2026-01-17 Anna Ferretti
+  2026-01-18 Anna Ferretti
+  2026-01-19 Anna Ferretti
+  2026-01-20 Anna Ferretti
+  2026-01-21 Anna Ferretti
+  2026-01-22 Anna Ferretti
+  2026-01-23 Anna Ferretti
+  2026-01-24 Anna Ferretti
+  2026-01-25 Anna Ferretti
+  2026-01-26 Anna Ferretti
+
+Richiesta ferie selezionata:
+  From: 2026-01-20 -> To: 2026-01-24
+Dipendente:
+  contactId: 5 | name: Tiziano | surname: Floriddia | email:tiziano.floriddia@email.it | whatsapp: 3275678845 | address: Via Nizza 55, Torino | fiscalCode: FLDTZN87A23C351W
+Giorni di ferie rimasti: 29
+Date disponibili comunicate:
+  2026-01-17 Tiziano Floriddia
+  2026-01-18 Tiziano Floriddia
+  2026-01-19 Tiziano Floriddia
+  2026-01-20 Tiziano Floriddia
+  2026-01-21 Tiziano Floriddia
+  2026-01-22 Tiziano Floriddia
+  2026-01-23 Tiziano Floriddia
+  2026-01-24 Tiziano Floriddia
+  2026-01-25 Tiziano Floriddia
+  2026-01-26 Tiziano Floriddia
+  2026-01-27 Tiziano Floriddia
+  2026-01-28 Tiziano Floriddia
+  2026-01-29 Tiziano Floriddia
+  2026-01-30 Tiziano Floriddia
+  2026-01-31 Tiziano Floriddia
+
+]]></system-out>
+    <system-err><![CDATA[2025-09-17 15:12:18.914 [INFO] catering.persistence.PersistenceManager: Database initialized successfully from C:/Users/giorg/OneDrive/Desktop/ProgettoSAS/Codice/catering/database/catering_init_sqlite.sql
+2025-09-17 15:12:18.930 [INFO] catering.businesslogic.shift.Shift: Loading all shifts from database
+2025-09-17 15:12:18.947 [INFO] catering.businesslogic.shift.Shift: Loaded 0 shifts
+2025-09-17 15:12:19.767 [INFO] catering.businesslogic.event.EventManager: Creating new event 'Pranzo Sociale Ordine Architetti' with chef Luca
+2025-09-17 15:12:19.813 [INFO] catering.businesslogic.event.Event: Saved event: Pranzo Sociale Ordine Architetti (ID: 1)
+2025-09-17 15:12:19.822 [INFO] catering.businesslogic.event.Event: Created EventInfo for event ID: 1 with numGuests = 0
+2025-09-17 15:12:19.829 [INFO] catering.businesslogic.event.Event: Created StaffEventInfo for event ID: 1
+2025-09-17 15:12:19.932 [INFO] catering.businesslogic.event.EventManager: Creating new event 'Battesimo Andrea Ferri' with chef Luca
+2025-09-17 15:12:19.946 [INFO] catering.businesslogic.event.Event: Saved event: Battesimo Andrea Ferri (ID: 2)
+2025-09-17 15:12:19.954 [INFO] catering.businesslogic.event.Event: Created EventInfo for event ID: 2 with numGuests = 0
+2025-09-17 15:12:19.963 [INFO] catering.businesslogic.event.Event: Created StaffEventInfo for event ID: 2
+2025-09-17 15:12:20.035 [INFO] catering.businesslogic.event.EventManager: Creating new event 'Colazione di lavoro Dept. Informatica' with chef Giorgio
+2025-09-17 15:12:20.044 [INFO] catering.businesslogic.event.Event: Saved event: Colazione di lavoro Dept. Informatica (ID: 3)
+2025-09-17 15:12:20.053 [INFO] catering.businesslogic.event.Event: Created EventInfo for event ID: 3 with numGuests = 0
+2025-09-17 15:12:20.064 [INFO] catering.businesslogic.event.Event: Created StaffEventInfo for event ID: 3
+2025-09-17 15:12:20.191 [INFO] catering.businesslogic.event.EventManager: Creating new event 'Cena di Gala Fondazione Philanthropos' with chef Tiziano
+2025-09-17 15:12:20.198 [INFO] catering.businesslogic.event.Event: Saved event: Cena di Gala Fondazione Philanthropos (ID: 4)
+2025-09-17 15:12:20.206 [INFO] catering.businesslogic.event.Event: Created EventInfo for event ID: 4 with numGuests = 0
+2025-09-17 15:12:20.214 [INFO] catering.businesslogic.event.Event: Created StaffEventInfo for event ID: 4
+2025-09-17 15:12:20.281 [INFO] catering.businesslogic.event.EventManager: Creating new event 'Presentazione Nuova Lancia Ypsilon' with chef Giorgio
+2025-09-17 15:12:20.318 [INFO] catering.businesslogic.event.Event: Saved event: Presentazione Nuova Lancia Ypsilon (ID: 5)
+2025-09-17 15:12:20.325 [INFO] catering.businesslogic.event.Event: Created EventInfo for event ID: 5 with numGuests = 0
+2025-09-17 15:12:20.332 [INFO] catering.businesslogic.event.Event: Created StaffEventInfo for event ID: 5
+]]></system-err>
+  </testcase>
+  <testcase name="testAcceptHolidayRequest" classname="catering.businesslogic.kitchen.SummarySheetTest" time="0.115">
+    <system-out><![CDATA[
+=== TEST 2: Accettazione Richiesta Ferie ===
+
+Descrizione: Accettando una richiesta ferie vedo che:
+  - La richiesta viene segnata dal sistema
+  - Le ferie disponibili vengono aggiornate
+  - Le disponibilità, se coperte dal periodo ferie, vengono gestite correttamente
+
+Richiesta ferie da accettare: From: 2026-01-18 -> To: 2026-01-26 ID Dipendente: 9
+Dipendente richiedente:
+  contactId: 9 | name: Anna | surname: Ferretti | email:anna.ferretti@email.it | whatsapp: 3463217782 | address: Via Mazzini 24, Torino | fiscalCode: FRRANA92I14E512A | kitchen: false | permanent: true | number of days off: 12 | Holiday: []
+
+Riepilogo disponibilità precedenti alla risposta:
+-- DISPONIBILITÀ - PRIMA --
+DATE        STAFFMEMBERID  
+2026-01-17  9              
+2026-01-18  9              
+2026-01-19  9              
+2026-01-20  9              
+2026-01-21  9              
+2026-01-22  9              
+2026-01-23  9              
+2026-01-24  9              
+2026-01-25  9              
+2026-01-26  9              
+---------------------------
+Ferie ora registrate: []
+Giorni ferie ancora disponibili: 12
+
+Accettazione in corso...
+
+Riepilogo nuove disponibilità:
+-- DISPONIBILITÀ - DOPO --
+DATE        STAFFMEMBERID  
+2026-01-17  9              
+---------------------------
+Ferie ora registrate: [From: 2026-01-18 -> To: 2026-01-26]
+Giorni ferie ancora disponibili: 3
+
+Richiesta ferie da accettare: From: 2026-01-20 -> To: 2026-01-24 ID Dipendente: 5
+Dipendente richiedente:
+  contactId: 5 | name: Tiziano | surname: Floriddia | email:tiziano.floriddia@email.it | whatsapp: 3275678845 | address: Via Nizza 55, Torino | fiscalCode: FLDTZN87A23C351W | kitchen: true | permanent: true | number of days off: 29 | Holiday: []
+
+Riepilogo disponibilità precedenti:
+-- DISPONIBILITÀ - PRIMA --
+DATE        STAFFMEMBERID  
+2026-01-17  5              
+2026-01-18  5              
+2026-01-19  5              
+2026-01-20  5              
+2026-01-21  5              
+2026-01-22  5              
+2026-01-23  5              
+2026-01-24  5              
+2026-01-25  5              
+2026-01-26  5              
+2026-01-27  5              
+2026-01-28  5              
+2026-01-29  5              
+2026-01-30  5              
+2026-01-31  5              
+---------------------------
+Ferie ora registrate: []
+Giorni ferie ancora disponibili: 29
+
+Accettazione in corso...
+
+Riepilogo nuove disponibilità:
+-- DISPONIBILITÀ - DOPO --
+DATE        STAFFMEMBERID  
+2026-01-17  5              
+2026-01-18  5              
+2026-01-19  5              
+2026-01-25  5              
+2026-01-26  5              
+2026-01-27  5              
+2026-01-28  5              
+2026-01-29  5              
+2026-01-30  5              
+2026-01-31  5              
+---------------------------
+Ferie ora registrate: [From: 2026-01-20 -> To: 2026-01-24]
+Giorni ferie ancora disponibili: 24
+
+]]></system-out>
+  </testcase>
+  <testcase name="testGetStatistics" classname="catering.businesslogic.kitchen.SummarySheetTest" time="0.078">
+    <system-out><![CDATA[
+=== TEST 3: Statistiche Dipendente ===
+
+Il proprietario, per valutare un lavoratore occasionale, visualizza:
+  - Ruoli coperti in eventi precedenti
+  - Note dagli eventi a cui ha lavorato
+  - Totale giorni di disponibilità forniti
+
+Statistiche di Stefania Bassi:
+Ruoli svolti:
+  Cameriera | Stefania Bassi
+  Barista | Stefania Bassi
+  Responsabile sala | Stefania Bassi
+
+Note sugli eventi frequentati:
+Title: servizio da perfezionare, attenzione ai piatti freddi
+Text: Evento riuscito molto bene, ottimi ricordi dei partecipanti. Da sistemare la gestione dei piatti caldi.
+
+Title: Stefania: cordialità eccellente, attenzione ai dettagli
+Text: Molto apprezzata dai presenti per cordialità. Lieve ritardo nelle ordinazioni a fine servizio.
+
+Title: Cucina: molto buona, personalizzare porzioni
+Text: Piatti buoni e originali, porzioni abbondanti. Da adattare per la prossima volta.
+
+Title: Piccoli errori sul servizio tavoli, risolvere per il futuro
+Text: Segnalati alcune consegne lente, staff da riorganizzare prima dei prossimi eventi.
+
+Title: Stefania: risorsa preziosa, impeccabile ai tavoli
+Text: Grande professionalità: Stefania ha sorpreso tutti per attenzione e dedizione.
+
+Totale disponibilità: 20 giorni
+
+]]></system-out>
+  </testcase>
+</testsuite>
